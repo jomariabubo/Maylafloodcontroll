@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flood Control — Home</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+<h1 class="logo">🌊 FloodControl - MAYLA</h1>
+<nav class="nav">
+<a href="index.html" class="glass-btn active">Home</a>
+<a href="about.html" class="glass-btn">About</a>
+<a href="measures.html" class="glass-btn">Measures</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-text glass-box">
+<h2>🌊 Flood Risk Simulation</h2>
+<p>Adjust rainfall intensity to see water levels rise and check recommended actions in real time.</p>
+</div>
+
+<div class="simulator glass-box">
+<div class="water" id="water"></div>
+<div class="raindrops" id="raindrops"></div>
+<div class="controls">
+<label for="intensity">Rainfall Intensity</label>
+<input type="range" id="intensity" min="0" max="100" value="20" />
+<p><span id="intensityValue">20</span>%</p>
+</div>
+<div class="status">
+<p>Risk: <strong id="riskText">Low</strong></p>
+<p id="adviceText">Monitor weather updates.</p>
+</div>
+</div>
+</section>
+
+<!-- ACTION CARDS -->
+<section class="actions">
+<h2>Quick Measures</h2>
+<div class="cards">
+<div class="card glass-box">
+<img src="sandbag.png" alt="Sandbags">
+<h3>Set Sandbags</h3>
+<p>Place sandbags to block floodwater from entering homes.</p>
+</div>
+<div class="card glass-box">
+<img src="drain.png" alt="Clear Drain">
+<h3>Clear Drains</h3>
+<p>Remove leaves & debris to keep water flowing freely.</p>
+</div>
+<div class="card glass-box">
+<img src="evacuation.png" alt="Evacuation">
+<h3>Plan Evacuation</h3>
+<p>Know evacuation routes and shelters in your area.</p>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<p>© 2025 FloodControl Concept | by Ms. Mayla Aloc</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
